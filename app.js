@@ -50,7 +50,6 @@ return `
 <button onclick="likeVideo('${video.id}')">
 ❤️
 </button>
-
 <span>${video.likes || 0}</span>
 
 <button onclick="shareVideo('${video.videoUrl}')">
@@ -61,14 +60,15 @@ return `
 ▶️
 </button>
 
+<div class="view-box">
+<div class="eye">👁️</div>
 <span>${video.views || 0}</span>
+</div>
 
 </div>
 
 <div class="video-info">
-
 <h3>${video.title}</h3>
-
 </div>
 
 <button
